@@ -1,0 +1,93 @@
+[
+  {
+    "ts": "2026-12-16T08:00:00Z",
+    "user": "alice",
+    "ip": "104.28.10.5",
+    "asn": "AS13335",
+    "country": "US",
+    "lat": 37.386,
+    "lon": -122.0838,
+    "device_id": "dev-mac-01",
+    "user_agent": "Mozilla/5.0 (Macintosh)",
+    "mfa": "approved",
+    "status": "success"
+  },
+  {
+    "ts": "2026-12-16T08:08:00Z",
+    "user": "alice",
+    "ip": "104.28.22.9",
+    "asn": "AS13335",
+    "country": "US",
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "device_id": "dev-mac-01",
+    "user_agent": "Mozilla/5.0 (Macintosh)",
+    "mfa": "session_reused",
+    "status": "success"
+  },
+  {
+    "ts": "2026-12-16T09:00:00Z",
+    "user": "charlie",
+    "ip": "73.162.44.10",
+    "asn": "AS7922",
+    "country": "US",
+    "lat": 37.3382,
+    "lon": -121.8863,
+    "device_id": "dev-win-09",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0)",
+    "mfa": "approved",
+    "status": "success"
+  },
+  {
+    "ts": "2026-12-16T09:10:00Z",
+    "user": "charlie",
+    "ip": "185.220.101.4",
+    "asn": "AS205100",
+    "country": "NL",
+    "lat": 52.3676,
+    "lon": 4.9041,
+    "device_id": "dev-unknown",
+    "user_agent": "python-requests/2.32",
+    "mfa": "none",
+    "status": "failure"
+  },
+  {
+    "ts": "2026-12-16T09:10:30Z",
+    "user": "charlie",
+    "ip": "185.220.101.4",
+    "asn": "AS205100",
+    "country": "NL",
+    "lat": 52.3676,
+    "lon": 4.9041,
+    "device_id": "dev-unknown",
+    "user_agent": "python-requests/2.32",
+    "mfa": "none",
+    "status": "failure"
+  },
+  {
+    "ts": "2026-12-16T09:11:00Z",
+    "user": "charlie",
+    "ip": "185.220.101.4",
+    "asn": "AS205100",
+    "country": "NL",
+    "lat": 52.3676,
+    "lon": 4.9041,
+    "device_id": "dev-unknown",
+    "user_agent": "python-requests/2.32",
+    "mfa": "none",
+    "status": "failure"
+  },
+  {
+    "ts": "2026-12-16T09:12:00Z",
+    "user": "charlie",
+    "ip": "185.220.101.4",
+    "asn": "AS205100",
+    "country": "NL",
+    "lat": 52.3676,
+    "lon": 4.9041,
+    "device_id": "dev-unknown",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64)",
+    "mfa": "approved",
+    "status": "success"
+  }
+]
