@@ -1,0 +1,13 @@
+max_plausible_kmh: 850.0
+known_vpn_asns:
+  AS13335: Cloudflare WARP / Corporate VPN
+weights:
+  impossible_travel: 35
+  new_asn: 20
+  new_device: 25
+  preceding_failures: 20
+  automation_ua: 15
+vpn_travel_discount: 30
+severity_thresholds:
+  high: 65
+  medium: 35
